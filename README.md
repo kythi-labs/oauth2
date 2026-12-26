@@ -1,5 +1,8 @@
 # OAuth2
 
+> Fork of [`ramosbugs/oauth2-rs`](https://github.com/ramosbugs/oauth2-rs) 5.0.0 that uses
+> [`jiff`](https://docs.rs/jiff) instead of `chrono`. Requires Rust 1.85.
+
 <a href="https://crates.io/crates/oauth2"><img src="https://img.shields.io/crates/v/oauth2.svg"></a>
 [![Build Status](https://github.com/ramosbugs/oauth2-rs/actions/workflows/main.yml/badge.svg)](https://github.com/ramosbugs/oauth2-rs/actions/workflows/main.yml)
 
