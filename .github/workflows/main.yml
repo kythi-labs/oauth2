@@ -26,10 +26,10 @@ jobs:
       fail-fast: false
       matrix:
         rust_os:
-          - { rust: 1.85.0, os: ubuntu-latest }
-          - { rust: stable, os: ubuntu-latest }
-          - { rust: beta, os: ubuntu-latest }
-          - { rust: nightly, os: ubuntu-latest }
+          - { rust: 1.85.0, os: blacksmith-4vcpu-ubuntu-2404 }
+          - { rust: stable, os: blacksmith-4vcpu-ubuntu-2404 }
+          - { rust: beta, os: blacksmith-4vcpu-ubuntu-2404 }
+          - { rust: nightly, os: blacksmith-4vcpu-ubuntu-2404 }
 
     env:
       CARGO_NET_GIT_FETCH_WITH_CLI: "true"
